@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>115年11月 各班出席統計｜全真青年道務</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fff;--ink:#2b2622;--mute:#7a6f63;--line:#e6dccb;--red:#b5352b;--gold:#c8962e;--blue:#2f6c9e;--green:#3d8a5a;--purple:#7651a3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:17px;line-height:1.6}
+header{background:linear-gradient(135deg,#8c2a22,#b5352b 60%,#c8962e);color:#fff;padding:26px 18px 22px;text-align:center}
+header h1{margin:0;font-size:clamp(21px,6.5vw,30px);letter-spacing:1px;line-height:1.35}
+header .ln{display:inline-block;white-space:nowrap}
+header p{margin:8px 0 0;opacity:.92;font-size:clamp(13px,4vw,16px)}
+.wrap{max-width:900px;margin:0 auto;padding:16px 14px 40px}
+.back{display:inline-block;margin:4px 0 10px;color:var(--blue);font-size:15px;text-decoration:none}
+.conclusion{background:#fff;border-left:7px solid var(--red);border-radius:12px;padding:14px 16px;margin:6px 0 16px;box-shadow:0 2px 6px #0000000d}
+.conclusion b{color:var(--red)}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:6px}
+@media(min-width:720px){.kpis{grid-template-columns:repeat(5,1fr)}}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center}
+.kpi small{display:block;color:var(--mute);font-size:13px}
+.kpi b{display:block;font-size:26px;line-height:1.3;color:var(--ink)}
+.kpi.hi b{color:var(--red)}
+.sec{margin:26px 0 10px;font-size:15px;color:var(--mute);font-weight:700;display:flex;align-items:center;gap:8px}
+.sec:after{content:"";flex:1;height:1px;background:var(--line)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 10px}
+.bar{display:grid;grid-template-columns:96px 1fr 62px;align-items:center;gap:8px;margin:8px 0;font-size:15px}
+.bar .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .track{background:#efe8da;border-radius:6px;height:20px;overflow:hidden}
+.bar .fill{height:100%;border-radius:6px}
+.bar .v{text-align:right;font-weight:700}
+.note{font-size:14px;color:var(--mute);margin:8px 2px 0}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:4px 0 6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;background:#fff;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:15px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+th{background:#f3ecdd;color:var(--mute);font-weight:700;font-size:14px;position:sticky;top:0}
+td.l,th.l{text-align:left}
+tr.grp td{background:#faf6ee;font-weight:700;text-align:left;color:var(--ink)}
+.pill{display:inline-block;min-width:62px;border-radius:999px;padding:1px 10px;font-weight:700;color:#fff}
+.g{background:var(--green)} .y{background:var(--gold)} .r{background:var(--red)} .n{background:#aaa}
+.watch{margin:0;padding:0;list-style:none}
+.watch li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.watch li b{display:block;font-size:17px;margin-bottom:2px}
+.tag{font-size:13px;color:#fff;border-radius:6px;padding:0 6px;margin-right:4px;background:var(--gold)}
+.tag.q{background:var(--purple)}
+footer{text-align:center;color:var(--mute);font-size:14px;margin-top:28px;line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="ln">115年度基礎忠恕瑞周</span><br><span class="ln">全真道院各班出席統計</span></h1>
+  <p>11 月份・點傳師、助理、幹部看</p>
+</header>
+<div class="wrap">
+  <a class="back" href="https://flyshinny.github.io/quanzhen-youth-hub/">← 回到資訊總入口</a>
+
+  <div class="conclusion">
+    <b>一句話結論：</b>11 月整體出席率約 <b id="c-all"></b>，學員 <b id="c-stu"></b>、輔導 <b id="c-tut"></b>。學員出席率明顯低於輔導，心靈成長班（<span id="c-sp"></span>）最需要關心。
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><small>應到人次</small><b id="k-s"></b></div>
+    <div class="kpi"><small>實到人次</small><b id="k-a"></b></div>
+    <div class="kpi hi"><small>整體出席率</small><b id="k-r"></b></div>
+    <div class="kpi"><small>學員出席率</small><b id="k-sr"></b></div>
+    <div class="kpi"><small>輔導出席率</small><b id="k-tr"></b></div>
+  </div>
+  <p class="note">人次＝應到或實到的人數加總（同一人每次出席都算一次）。整體不含綜合班（212 人次，表上沒有實到數字）。</p>
+
+  <div class="sec">各部門出席率（由高到低）</div>
+  <div class="panel">
+    <div class="legend">
+      <span><i style="background:var(--green)"></i>70% 以上</span>
+      <span><i style="background:var(--gold)"></i>50%～69%</span>
+      <span><i style="background:var(--red)"></i>不到 50%</span>
+    </div>
+    <div id="bars"></div>
+    <p class="note">出席率＝實到人次 ÷ 應到人次（學員＋輔導合計）。</p>
+  </div>
+
+  <div class="sec">需要留意的地方</div>
+  <ul class="watch">
+    <li><b><span class="tag">重點</span>學員出席率比輔導低很多</b>學員 <span id="w-stu"></span>，輔導 <span id="w-tut"></span>。心靈成長班學員只有 35%，是全表最低的一塊，應到人數也最多（805 人次，佔全部應到約三成五）。</li>
+    <li><b><span class="tag">重點</span>天選的青年班、兒童班出席率最低</b>天選青年班 11.5%、兒童班 16.2%，兩班實到人數都很少，可以先了解原因。</li>
+    <li><b><span class="tag q">待確認</span>高級部二年級（2025）輔導實到比應到多</b>應到 17 人、實到 25 人（147%），可能是名單漏列或臨時加入的人，請班長核對。</li>
+    <li><b><span class="tag q">待確認</span>全真社青班最近出席日是 10/31</b>表上 11 月沒有出席紀錄，請確認是否暫停或名單要更新。</li>
+    <li><b><span class="tag q">待確認</span>小高班最近出席日是 11/01</b>其他班多是 11/15 或 11/22，請確認是否還在上課。</li>
+    <li><b><span class="tag q">待確認</span>綜合班 212 人次沒有實到數字</b>所以沒有放進整體出席率，請統計單位補上實到人數。</li>
+  </ul>
+
+  <div class="sec">各班明細</div>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="l">班別</th>
+          <th>學員<br>實到／應到</th><th>學員<br>出席率</th>
+          <th>輔導<br>實到／應到</th><th>輔導<br>出席率</th>
+          <th>合計<br>出席率</th><th>最近<br>出席日</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    資料來源：115 年度 11 月各班出席人數統計表（數字依表上的數值輸入）<br>
+    有修正會更新本頁・最新資訊請回到總入口
+  </footer>
+</div>
+
+<script>
+// 每列：班別、大分類、學員應到、學員實到、輔導應到、輔導實到、最近出席日
+const GROUPS = [
+  { name:'初級部', rows:[
+    ['一年級 48期',32,29,48,43,'11/15'],
+    ['一年級 三班',42,20,22,17,'11/22'],
+    ['二年級 47期',29,19,58,49,'11/15'],
+    ['三年級 46期',22,16,61,40,'11/22'],
+    ['四年級 44期',18,13,49,43,'11/15'] ]},
+  { name:'中級部', rows:[
+    ['二年級 41・42期',34,28,13,7,'11/22'],
+    ['四年級 39・40期',54,45,4,2,'11/15'] ]},
+  { name:'高級部', rows:[
+    ['二年級 2025',23,20,17,25,'11/22'],
+    ['四年級 2023',11,10,31,28,'11/22'] ]},
+  { name:'青少年道育班', rows:[
+    ['小初班',11,9,18,16,'11/15'],
+    ['小高班',20,10,13,13,'11/01'],
+    ['國中班',12,6,9,7,'11/15'],
+    ['青年班',16,13,8,5,'11/15'] ]},
+  { name:'兒童讀經班', rows:[
+    ['1.3 週日班',9,9,12,8,'11/15'],
+    ['2.4 週日班',6,6,10,10,'11/22'] ]},
+  { name:'全真社青班', rows:[
+    ['全真社青班',46,22,31,19,'10/31'] ]},
+  { name:'心靈成長班（五期）', rows:[
+    ['心靈成長班',73,17,49,39,'11/07'],
+    ['啟信二班',120,52,50,41,'11/07'],
+    ['春暉班',166,73,27,22,'11/07'],
+    ['精靈班',52,17,14,8,'11/07'],
+    ['大樹苗1',38,13,20,9,'11/07'],
+    ['大樹苗2',35,8,13,8,'11/07'],
+    ['小太陽1',18,4,23,11,'11/07'],
+    ['小太陽2',42,9,9,7,'11/07'],
+    ['小豆苗班',34,12,9,7,'11/07'],
+    ['幹部',0,0,13,6,'11/07'] ]},
+  { name:'清修班', rows:[ ['清修班',48,33,0,0,'11/08'] ]},
+  { name:'至善壇辦班', rows:[ ['至善壇辦班',287,194,0,0,'11/28'] ]},
+  { name:'天選', rows:[
+    ['團圓班',197,149,0,0,'11/21'],
+    ['青年班',104,12,0,0,'11/21'],
+    ['兒童班',35,4,2,2,'11/21'] ]}
+];
+
+const pct = (a,s) => s ? (a/s*100) : null;
+const fmt = v => v===null ? '—' : v.toFixed(1)+'%';
+const cls = v => v===null ? 'n' : v>=70 ? 'g' : v>=50 ? 'y' : 'r';
+const barColor = v => v>=70 ? 'var(--green)' : v>=50 ? 'var(--gold)' : 'var(--red)';
+
+// 總數與各大組合計
+let S=0,A=0,TS=0,TA=0;
+const groupSum = GROUPS.map(g => {
+  let s=0,a=0,ts=0,ta=0;
+  g.rows.forEach(r => { s+=r[1]; a+=r[2]; ts+=r[3]; ta+=r[4]; });
+  S+=s; A+=a; TS+=ts; TA+=ta;
+  return { name:g.name, s:s+ts, a:a+ta };
+});
+const all = pct(A+TA, S+TS), stu = pct(A,S), tut = pct(TA,TS);
+function groups(name){ const g=GROUPS.find(x=>x.name===name); let a=0,s=0; g.rows.forEach(r=>{s+=r[1]+r[3];a+=r[2]+r[4];}); return pct(a,s); }
+const spRate = groups('心靈成長班（五期）');
+
+const put = (id,t) => document.getElementById(id).textContent = t;
+put('c-all', fmt(all)); put('c-stu', fmt(stu)); put('c-tut', fmt(tut)); put('c-sp', fmt(spRate));
+put('w-stu', fmt(stu)); put('w-tut', fmt(tut));
+put('k-s', (S+TS).toLocaleString()); put('k-a', (A+TA).toLocaleString());
+put('k-r', fmt(all)); put('k-sr', fmt(stu)); put('k-tr', fmt(tut));
+
+// 各部門長條
+const bars = groupSum.map(x => ({ name:x.name, v: pct(x.a,x.s) })).sort((p,q)=>q.v-p.v);
+const maxV = Math.max(100, ...bars.map(b=>b.v));
+document.getElementById('bars').innerHTML = bars.map(b =>
+  `<div class="bar"><div class="nm">${b.name}</div>
+   <div class="track"><div class="fill" style="width:${Math.min(b.v,100)}%;background:${barColor(b.v)}"></div></div>
+   <div class="v">${fmt(b.v)}</div></div>`).join('');
+
+// 明細表
+let html='';
+GROUPS.forEach(g => {
+  html += `<tr class="grp"><td class="l" colspan="7">${g.name}</td></tr>`;
+  g.rows.forEach(r => {
+    const sr = pct(r[2],r[1]), tr = pct(r[4],r[3]);
+    const cr = pct(r[2]+r[4], r[1]+r[3]);
+    html += `<tr>
+      <td class="l">${r[0]}</td>
+      <td>${r[2]}／${r[1]}</td>
+      <td><span class="pill ${cls(sr)}">${fmt(sr)}</span></td>
+      <td>${r[4]}／${r[3]}</td>
+      <td><span class="pill ${cls(tr)}">${fmt(tr)}</span></td>
+      <td><span class="pill ${cls(cr)}">${fmt(cr)}</span></td>
+      <td>${r[5]}</td></tr>`;
+  });
+});
+document.getElementById('tbody').innerHTML = html;
+</script>
+</body>
+</html>
